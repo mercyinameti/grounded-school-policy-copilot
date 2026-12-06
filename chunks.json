@@ -1,0 +1,128 @@
+[
+  {
+    "chunk_id": "code_of_conduct_v1-clause-1",
+    "document": "Code of Conduct",
+    "file": "code_of_conduct_v1.txt",
+    "version": 1,
+    "effective_date": "2026-12-01",
+    "clause": 1,
+    "text": "Students must attend lectures and sit examinations on the dates in the official timetable."
+  },
+  {
+    "chunk_id": "code_of_conduct_v1-clause-2",
+    "document": "Code of Conduct",
+    "file": "code_of_conduct_v1.txt",
+    "version": 1,
+    "effective_date": "2026-12-01",
+    "clause": 2,
+    "text": "Students must not possess or use prohibited substances on school premises."
+  },
+  {
+    "chunk_id": "code_of_conduct_v1-clause-3",
+    "document": "Code of Conduct",
+    "file": "code_of_conduct_v1.txt",
+    "version": 1,
+    "effective_date": "2026-12-01",
+    "clause": 3,
+    "text": "Cheating in any examination is a disciplinary offence and is referred to the student affairs office."
+  },
+  {
+    "chunk_id": "code_of_conduct_v1-clause-4",
+    "document": "Code of Conduct",
+    "file": "code_of_conduct_v1.txt",
+    "version": 1,
+    "effective_date": "2026-12-01",
+    "clause": 4,
+    "text": "Students must wear the standard approved attire for their department when on school premises."
+  },
+  {
+    "chunk_id": "code_of_conduct_v1-clause-5",
+    "document": "Code of Conduct",
+    "file": "code_of_conduct_v1.txt",
+    "version": 1,
+    "effective_date": "2026-12-01",
+    "clause": 5,
+    "text": "Guns, weapons and any other harmful objects may not be possessed by students on school premises. A student found with one will be expelled automatically."
+  },
+  {
+    "chunk_id": "hostel_policy_v1-clause-1",
+    "document": "Hostel Policy",
+    "file": "hostel_policy_v1.txt",
+    "version": 1,
+    "effective_date": "2026-12-01",
+    "clause": 1,
+    "text": "Hostel rooms are allocated only to students who have paid the hostel fee in full."
+  },
+  {
+    "chunk_id": "hostel_policy_v1-clause-2",
+    "document": "Hostel Policy",
+    "file": "hostel_policy_v1.txt",
+    "version": 1,
+    "effective_date": "2026-12-01",
+    "clause": 2,
+    "text": "Students must vacate their hostel room within 48 hours after their last examination of the term."
+  },
+  {
+    "chunk_id": "hostel_policy_v1-clause-3",
+    "document": "Hostel Policy",
+    "file": "hostel_policy_v1.txt",
+    "version": 1,
+    "effective_date": "2026-12-01",
+    "clause": 3,
+    "text": "Visitors may wait in the hostel reception area between 9:00 a.m. and 6:00 p.m. Visitors may not enter student rooms."
+  },
+  {
+    "chunk_id": "late_fee_policy_v1-clause-1",
+    "document": "Late Fee Policy",
+    "file": "late_fee_policy_v1.txt",
+    "version": 1,
+    "effective_date": "2026-12-01",
+    "clause": 1,
+    "text": "Fees not paid by the due date stated on the fee schedule attract a late fee of 2,000 naira per week."
+  },
+  {
+    "chunk_id": "late_fee_policy_v1-clause-2",
+    "document": "Late Fee Policy",
+    "file": "late_fee_policy_v1.txt",
+    "version": 1,
+    "effective_date": "2026-12-01",
+    "clause": 2,
+    "text": "Students with a late fee outstanding cannot sit end-of-term exams."
+  },
+  {
+    "chunk_id": "late_fee_policy_v1-clause-3",
+    "document": "Late Fee Policy",
+    "file": "late_fee_policy_v1.txt",
+    "version": 1,
+    "effective_date": "2026-12-01",
+    "clause": 3,
+    "text": "Fee waivers are granted for a stated period only, to students with documented financial hardship or unforeseen circumstances that have been validated by the bursary."
+  },
+  {
+    "chunk_id": "late_fee_policy_v2-clause-1",
+    "document": "Late Fee Policy",
+    "file": "late_fee_policy_v2.txt",
+    "version": 2,
+    "effective_date": "2027-02-01",
+    "clause": 1,
+    "text": "Fees not paid by the due date stated on the fee schedule attract a late fee of 3,000 naira per week."
+  },
+  {
+    "chunk_id": "late_fee_policy_v2-clause-2",
+    "document": "Late Fee Policy",
+    "file": "late_fee_policy_v2.txt",
+    "version": 2,
+    "effective_date": "2027-02-01",
+    "clause": 2,
+    "text": "Students who have paid at least 50% of the total school fees may sit end-of-term exams, but must pay the balance in full before their results are released."
+  },
+  {
+    "chunk_id": "late_fee_policy_v2-clause-3",
+    "document": "Late Fee Policy",
+    "file": "late_fee_policy_v2.txt",
+    "version": 2,
+    "effective_date": "2027-02-01",
+    "clause": 3,
+    "text": "Fee waivers are granted for a stated period only, to students with documented financial hardship or unforeseen circumstances that have been validated by the bursary."
+  }
+]

@@ -1,0 +1,7 @@
+Hostel Policy
+Version: 1
+Effective date: 1 December 2026
+
+1. Hostel rooms are allocated only to students who have paid the hostel fee in full.
+2. Students must vacate their hostel room within 48 hours after their last examination of the term.
+3. Visitors may wait in the hostel reception area between 9:00 a.m. and 6:00 p.m. Visitors may not enter student rooms.
