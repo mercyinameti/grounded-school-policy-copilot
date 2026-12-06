@@ -4,7 +4,7 @@ Answers school policy questions only from the policy clauses in force on a given
 
 ## Links
 
-- Presentation: [Grounded_School_Policy_Copilot.pdf](https://github.com/mercyinameti/grounded-school-policy-copilot/blob/main/Grounded_School_Policy_Copilot.pdf)
+- Presentation: [Grounded_School_Policy_Copilot.pdf](https://github.com/mercyinameti/grounded-school-policy-copilot/commit/03094db0b3e59feaae3e5350d62b6ceb2d3b225f)
 - Demo video (4 min 20 s): https://youtu.be/7eYRCtkgZyw
 
 ## Files, in order of use
